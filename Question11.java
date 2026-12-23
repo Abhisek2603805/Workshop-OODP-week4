@@ -1,0 +1,19 @@
+package week4;
+public class Question11 {
+    public static void main(String[] args) {
+
+        try {
+            int a = 10;
+            int b = 0;
+            int result = a / b;
+
+            System.out.println(result);
+        }
+        catch (ArithmeticException e) {
+            System.out.println("Exception handled");
+        }
+        finally {
+            System.out.println("Finally block executed");
+        }
+    }
+}
